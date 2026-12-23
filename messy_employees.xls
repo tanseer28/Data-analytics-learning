@@ -1,0 +1,213 @@
+Employee ID,Name,Department,City,Age,Salary,Experience,Performance Score,Projects Completed,Joining Date
+138,Neha Verma,HR, delhi,40,37000,11,3,1,23-05-23
+118,Aman Malhotra,HR,Bangalore,27,57000,8,5,14,
+106,Deepak Joshi, Finance ,Mumbai,47,,7,,3,20-02-21
+186,Sneha Sharma, HR ,,24,67000,17,,4,10-01-22
+272,Divya Mehta,Finance ,MUMBAI,37,47000,11,,15,16-03-19
+263,Isha Menon,HR ,Delhi,22,56000,0,6,12,not available
+120,Kavya Iyer,Marketing ,Chennai,48,45000,5,,3,08-08-15
+166,Priya Das, Marketing ,MUMBAI,28,71000,17,,13,20-10-23
+284,Kavya Das,Marketing,,28,97000,9,8,15,05-10-24
+151,Anjali Nair,HR,,24,"65,000",7,,3,10-12-17
+228,Riya Nair,Engineering,,37,N/A,9,7,15,06-12-15
+195,Rahul Das,Marketing,Pune,42,46000,11,9,4,18-10-19
+273,Karan Malhotra,HR,Bangalore,52,Rs.27000,10,6,0,05-12-24
+209,Riya Pillai,Engineering ,,24,36000,13,3,,10-01-15
+150,Aman Mehta,Engineering,,,89000,,3,15,20-06-19
+102,Arjun Das,HR,Bangalore,39,N/A,5,,10,04-07-16
+215,Rohan Verma,DATA SCIENCE,Pune,51,97000,0,10,1,not available
+222,Vikram Malhotra,hr,Chennai,150,30000,,1,6,25-12-16
+190,Divya Menon,Marketing ,,24,N/A,2,10,4,12-06-22
+282,Priya Sharma,Data Science,Bangalore,-1,,18,3,6,03-07-15
+245,Manish Joshi,Marketing,Bangalore,53,Rs.74000,15,2,0,02-05-18
+128,Karan Iyer,Finance,,150,59000,2,3,6,11-07-21
+156,Manish Nair,HR,Bangalore,52,46000,10,,12,03-06-23
+300,Kavya Kapoor,ENGINEERING,Bangalore,-1,62000,6,1,,16-12-18
+238,Sneha Shah,data science,MUMBAI,27,29000,7,,10,
+244,Isha Gupta,data science,,49,,15,5,5,not available
+173,Rohan Rao,HR,Bangalore,31,69000,3,10,2,25-08-22
+135,Rohan Malhotra,Finance,Chennai,,88000,6,10,8,not available
+133,Nikhil Shah, HR ,Jammu,28,105000,19,9,11,11-11-23
+121,Rohan Menon,Marketing, delhi,47,28000,8,7,10,06-05-16
+137,Vikram Malhotra, Finance ,Mumbai,41,83000,7,,5,
+191,Sneha Joshi,HR, delhi,39,75000,3,7,3,not available
+237,Anjali Das,Finance ,Bangalore,,113000,4,,12,
+155,Riya Menon,HR,Bangalore,28,111000,,2,10,
+243,Neha Nair,HR,Bangalore,44,100000,14,6,7,23-03-23
+281,Divya Reddy,Data Science,MUMBAI,25,53000,3,4,1,14-09-21
+279,Karan Shah,Finance,Jammu,25,55000,,1,2,07-08-24
+123,Kavya Malhotra,Data Science,,42,110000,9,5,4,13-11-21
+227,Sneha Singh,engineering,Mumbai,40,117000,16,9,7,27-06-19
+255,Aman Kapoor,Marketing,Pune,150,60000,19,9,6,02-04-22
+220,Karan Kapoor,Data Science,,55,,13,,15,28-05-18
+261,Arjun Das,Marketing ,Mumbai,36,,7,10,3,26-09-15
+140,Meera Iyer,Marketing , delhi,27,97000,3,7,14,10-07-24
+247,Vikram Menon,ENGINEERING,MUMBAI,,58000,3,7,4,
+162,Meera Shah,ENGINEERING, delhi,54,82000,14,5,0,not available
+179,Meera Pillai,Finance ,Bangalore,55,Rs.37000,10,3,5,not available
+275,Nikhil Shah,Data Science,Bangalore,30,118000,0,10,7,16-02-24
+148,Deepak Das,marketing,Delhi,26,90000,13,5,9,
+146,Riya Rao,Data Science,Chennai,,Rs.49000,,9,9,01-02-22
+109,Rohan Reddy,Data Science ,Pune,,33000,17,,6,
+132,Sneha Singh,Marketing,Bangalore,,85000,8,5,,22-10-19
+264,Divya Sharma,Engineering,Mumbai,27,116000,7,10,4,19-02-21
+194,Manish Sharma,Data Science , delhi,30,98000,20,6,5,
+129,Divya Kapoor,Marketing ,,23,,15,7,7,14-05-18
+272,Divya Mehta,Finance ,MUMBAI,37,47000,11,,15,16-03-19
+283,Isha Malhotra,HR,Chennai,27,65000,17,9,0,26-07-16
+254,Kavya Sharma,hr,Pune,50,26000,6,2,4,24-10-16
+276,Vikram Iyer,Finance,Mumbai,,46000,0,6,3,13-01-15
+119,Divya Shah,Engineering ,Jammu,49,72000,1,4,7,25-06-16
+256,Karan Pillai,Engineering,MUMBAI,55,88000,11,7,5,01-02-22
+258,Anjali Nair,FINANCE,,41,100000,7,2,1,01-02-17
+154,Rohan Verma,Engineering,MUMBAI,40,73000,0,1,15,20-04-19
+123,Kavya Malhotra,Data Science,,42,110000,9,5,4,13-11-21
+177,Arjun Nair,Finance,MUMBAI,40,,19,3,9,
+241,Anjali Pillai,marketing,Bangalore,150,47000,,3,13,07-08-24
+204,Riya Singh,engineering,Pune,55,86000,4,1,10,not available
+139,Riya Das,engineering,,,"61,000",10,,2,19-02-22
+115,Nikhil Shah,HR,MUMBAI,47,111000,18,2,,22-04-19
+240,Priya Sharma,Finance,,,83000,,6,9,28-01-16
+120,Kavya Iyer,Marketing ,Chennai,48,76000,5,,3,08-08-15
+161,Aman Menon,Marketing,Pune,33,94000,0,10,0,05-01-19
+218,Manish Shah,HR ,Pune,35,27000,3,1,14,
+288,Sneha Das,data science,Mumbai,150,82000,11,5,12,25-10-17
+214,Arjun Sharma,Engineering ,Mumbai,150,Rs.95000,4,4,15,
+216,Manish Pillai,Engineering,,30,77000,11,2,4,06-02-20
+259,Rohan Singh,Data Science,Delhi,38,Rs.91000,11,,13,not available
+289,Sneha Verma, Finance ,Pune,23,Rs.77000,15,5,9,13-07-19
+250,Vikram Reddy,finance,Pune,51,25000,2,8,10,not available
+265,Rohan Iyer,Marketing,Mumbai,47,58000,,4,3,15-03-16
+239,Nikhil Mehta,hr,Jammu,50,99000,,1,3,04-02-21
+166,Priya Das, Marketing ,MUMBAI,28,86000,17,,13,20-10-23
+232,Rahul Verma,Finance,Chennai,46,73000,11,8,8,
+182,Anjali Pillai,Data Science,Mumbai,25,,16,6,0,21-12-16
+180,Pooja Rao,HR,Jammu,150,N/A,7,10,14,17-07-19
+178,Deepak Menon, Data Science ,Delhi,55,67000,20,6,5,07-08-20
+201,Meera Singh,HR,Bangalore,,,17,2,11,
+101,Isha Nair,Engineering,MUMBAI,37,119000,4,7,0,17-04-18
+249,Kavya Pillai,Marketing ,,53,,18,2,2,not available
+172,Deepak Nair,Finance,,37,80000,18,5,10,
+105,Rahul Rao,Finance ,MUMBAI,24,32000,12,6,15,
+153,Rahul Sharma,Data Science,Jammu,51,110000,17,10,13,not available
+227,Sneha Singh,engineering,Mumbai,40,117000,16,9,7,27-06-19
+231,Isha Pillai,Finance,,,106000,7,3,12,26-05-24
+230,Karan Nair,Finance, delhi,150,97000,10,6,3,20-10-24
+184,Meera Verma,Engineering, delhi,51,,,10,4,12-04-24
+200,Kavya Mehta,HR ,Chennai,150,"108,000",0,,12,02-07-15
+271,Nikhil Iyer,finance,Bangalore,39,53000,15,2,7,25-04-24
+229,Rohan Shah,HR ,Mumbai,24,Rs.37000,,5,1,07-01-20
+202,Deepak Sharma,data science,Bangalore,24,30000,,10,4,06-06-24
+226,Deepak Sharma,Marketing ,Jammu,26,105000,0,1,15,01-01-22
+248,Deepak Singh,finance,Bangalore,42,93000,9,7,8,28-12-17
+242,Isha Gupta,Data Science,Jammu,35,115000,2,6,14,16-09-20
+174,Rohan Shah,Finance,Jammu,,81000,20,9,9,02-01-22
+277,Sneha Sharma,DATA SCIENCE,Mumbai,46,73000,15,1,0,03-02-19
+157,Priya Iyer,HR,,38,83000,20,1,,21-04-24
+159,Manish Sharma,Engineering ,Pune,39,,11,6,11,not available
+247,Vikram Menon,ENGINEERING,MUMBAI,,58000,3,7,4,
+124,Manish Sharma,data science,,40,25000,13,4,15,03-11-17
+205,Deepak Pillai, Engineering ,Jammu,150,Rs.42000,,3,10,not available
+152,Nikhil Gupta,Finance,Bangalore,31,,16,3,12,19-08-18
+149,Nikhil Pillai,Data Science,Pune,51,,6,7,10,not available
+183,Rahul Verma,Finance ,Chennai,,85000,19,,4,14-09-24
+171,Arjun Reddy,Data Science ,MUMBAI,49,119000,14,7,13,not available
+251,Sneha Sharma, Finance ,,,31000,0,1,6,10-11-17
+165,Priya Reddy, Engineering ,Jammu,150,119000,1,,1,12-05-24
+107,Arjun Singh,HR,Chennai,22,92000,17,7,14,25-09-19
+292,Neha Singh, HR ,,54,85000,5,3,8,22-03-23
+291,Aman Joshi,Marketing,Chennai,25,91000,10,5,12,23-10-15
+131,Aman Shah,Finance ,Jammu,48,73000,,4,2,08-01-15
+142,Isha Iyer,Data Science,Bangalore,38,112000,13,,4,26-03-15
+163,Suresh Kapoor,Engineering,,26,66000,8,9,13,25-09-18
+197,Manish Rao,FINANCE,Jammu,,34000,,10,10,28-12-20
+110,Nikhil Iyer,Data Science,Delhi,26,56000,0,2,1,28-01-16
+122,Nikhil Rao,HR,Chennai,-1,69000,3,1,13,22-09-23
+212,Priya Sharma,Finance,Chennai,38,99000,7,3,9,10-11-16
+236,Suresh Menon,Data Science,Mumbai,37,"62,000",12,10,5,not available
+299,Neha Reddy,DATA SCIENCE,Mumbai,52,40000,6,9,4,24-09-16
+221,Vikram Malhotra,HR,Mumbai,30,Rs.78000,7,,11,07-01-19
+298,Suresh Das,engineering, delhi,29,89000,20,10,1,01-01-16
+293,Nikhil Kapoor,Finance,,48,120000,11,2,1,
+114,Riya Shah, HR ,Jammu,31,"116,000",9,1,15,02-03-23
+139,Riya Das,engineering,,,"61,000",10,,2,19-02-22
+272,Divya Mehta,Finance ,MUMBAI,37,47000,11,,15,16-03-19
+189,Riya Menon,data science,MUMBAI,,,,7,1,17-06-21
+253,Anjali Pillai, Engineering ,Mumbai,49,68000,15,2,10,13-03-19
+164,Arjun Reddy,Data Science,Jammu,51,77000,13,5,4,27-02-16
+211,Rahul Pillai, HR ,Mumbai,47,49000,16,3,15,09-01-18
+296,Aman Verma,HR,Pune,22,118000,16,4,11,13-02-17
+234,Rahul Gupta,Data Science,,41,42000,15,5,9,09-06-16
+233,Meera Malhotra,HR,,27,38000,17,1,13,18-12-16
+187,Neha Menon,Finance,Delhi,52,,1,6,3,13-07-20
+158,Priya Iyer,Data Science, delhi,24,42000,15,3,14,24-12-17
+235,Arjun Sharma,Data Science,Jammu,22,42000,10,,4,23-10-20
+104,Rohan Nair,FINANCE,MUMBAI,32,106000,11,3,7,09-07-22
+300,Kavya Kapoor,ENGINEERING,Bangalore,-1,50000,6,1,,16-12-18
+167,Arjun Menon, HR ,Delhi,23,113000,8,,4,05-02-21
+117,Karan Das, HR ,Mumbai,150,Rs.63000,9,2,4,07-10-19
+294,Karan Mehta,Engineering ,Pune,55,,13,6,14,06-12-20
+285,Aman Malhotra,ENGINEERING,Chennai,,67000,8,5,15,05-04-16
+206,Pooja Malhotra,Marketing,,36,60000,9,6,8,22-10-16
+269,Rohan Das,Data Science,,33,,6,3,7,14-08-19
+225,Karan Joshi, Data Science ,Bangalore,51,"107,000",11,9,1,22-01-15
+262,Aman Menon,ENGINEERING,Pune,42,61000,,5,9,15-04-24
+268,Vikram Sharma,Data Science,Bangalore,38,112000,0,,10,06-10-21
+108,Meera Malhotra,hr,,45,50000,17,1,,02-04-19
+287,Divya Rao,Marketing,Chennai,37,50000,14,,14,04-11-21
+198,Manish Iyer,hr,Bangalore,,38000,3,2,9,08-07-24
+257,Kavya Pillai,Marketing,Mumbai,54,,20,9,4,
+280,Rohan Nair,Finance, delhi,41,85000,,7,,not available
+286,Pooja Menon, Finance ,Delhi,,78000,6,,5,17-12-19
+246,Rohan Menon,Marketing , delhi,54,"83,000",18,,14,04-07-18
+224,Neha Mehta,HR ,Pune,23,53000,17,6,12,18-08-18
+252,Anjali Reddy,Finance,Mumbai,25,72000,20,2,6,19-03-16
+207,Pooja Rao,Marketing,Pune,27,30000,14,9,8,24-10-16
+127,Pooja Sharma,data science,Chennai,150,Rs.117000,14,,8,21-08-23
+141,Isha Nair, Marketing ,Bangalore,27,52000,7,1,14,10-08-24
+116,Manish Singh,Data Science,Mumbai,51,110000,2,9,8,not available
+134,Meera Joshi,Data Science,,31,N/A,5,,8,15-04-22
+129,Divya Kapoor,Marketing ,,23,,15,7,7,14-05-18
+143,Manish Nair,Data Science,MUMBAI,47,84000,,1,10,03-01-19
+267,Manish Iyer,HR,Mumbai,38,111000,0,8,4,27-01-15
+208,Pooja Singh,HR,Bangalore,25,106000,13,1,5,21-08-22
+223,Neha Das,Data Science,Jammu,40,95000,14,9,14,07-06-22
+199,Pooja Verma,Marketing ,Mumbai,,"45,000",15,7,14,not available
+170,Aman Joshi,Marketing,,38,52000,10,3,12,18-09-18
+286,Pooja Menon, Finance ,Delhi,,36000,6,,5,17-12-19
+278,Meera Reddy,engineering,Bangalore,52,36000,13,1,10,23-07-18
+203,Arjun Singh,HR ,,,"90,000",0,10,0,21-05-22
+297,Kavya Mehta,Engineering ,Jammu,,30000,16,8,6,08-01-21
+147,Priya Mehta,finance,,27,,,5,8,15-09-17
+188,Kavya Nair,MARKETING,,-1,"113,000",8,,5,04-06-19
+196,Nikhil Das, Marketing ,Pune,24,104000,2,10,0,10-08-18
+124,Manish Sharma,data science,,40,25000,13,4,15,03-11-17
+169,Divya Reddy,DATA SCIENCE,Mumbai,48,N/A,6,5,15,08-01-19
+260,Rohan Singh,data science,MUMBAI,53,71000,11,2,0,02-04-15
+213,Isha Rao,MARKETING,Pune,45,N/A,,,2,23-09-22
+192,Arjun Menon,Marketing,Mumbai,50,42000,14,9,,23-03-19
+185,Suresh Joshi, Marketing ,Delhi,55,110000,2,7,8,26-06-15
+144,Rohan Gupta,finance,MUMBAI,-1,30000,,7,15,14-06-22
+266,Rahul Gupta,HR,Chennai,,N/A,8,10,6,23-04-20
+270,Suresh Menon,FINANCE,,-1,,7,,15,11-09-24
+136,Neha Iyer,HR ,,,"55,000",0,4,11,12-09-23
+103,Meera Menon, Engineering ,MUMBAI,46,83000,17,4,2,28-04-16
+112,Isha Sharma,ENGINEERING,Bangalore,28,118000,6,7,8,15-02-18
+295,Sneha Gupta,Marketing,,,106000,8,2,13,14-07-21
+125,Riya Iyer,Engineering ,,36,55000,4,,2,not available
+130,Nikhil Verma, Data Science ,Mumbai,150,N/A,0,7,14,13-05-15
+290,Isha Kapoor,MARKETING,Chennai,47,Rs.63000,0,2,2,11-11-19
+210,Rohan Rao,FINANCE,Mumbai,53,Rs.107000,,6,14,06-12-19
+181,Deepak Singh,HR,Chennai,52,57000,17,,5,05-09-22
+274,Karan Gupta,Engineering,,28,,9,8,10,20-12-23
+193,Divya Menon,HR,,30,40000,15,9,2,24-08-23
+175,Nikhil Rao,hr,Jammu,150,,,10,4,
+111,Kavya Rao, Finance ,Mumbai,,87000,,2,13,15-07-21
+145,Manish Nair,FINANCE,Jammu,40,"113,000",17,5,3,not available
+126,Deepak Sharma,Data Science,Delhi,28,43000,7,9,3,22-08-17
+113,Pooja Rao,HR ,,37,26000,,1,12,26-08-19
+219,Deepak Iyer,Finance,,42,118000,9,5,1,
+168,Neha Malhotra,HR,MUMBAI,51,,5,10,1,not available
+176,Divya Menon,Marketing,Chennai,-1,N/A,16,7,10,26-01-24
+217,Isha Pillai,Marketing ,Pune,,25000,17,4,11,25-02-15
+160,Nikhil Rao, Engineering ,Mumbai,25,52000,7,9,6,25-06-18
