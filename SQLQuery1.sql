@@ -157,3 +157,93 @@ values(8,'wasiq','k@gmail','BLR',11)
 insert into employe(id,name)
 values(7,'wasiq')
 select * from employe
+/*
+------------------------------------------------------------
+PART 2 - added for interview practice
+ORDER BY, COUNT, SUM, AVG, GROUP BY, JOIN
+------------------------------------------------------------
+*/
+
+use ilsdb
+
+-- ORDER BY : sort data (ASC = small to big, DESC = big to small)
+select * from employe
+order by salary desc
+
+select * from employe
+order by name asc
+
+-- COUNT : total number of rows
+select count(*) as total_employees
+from employe
+
+-- SUM : total of a numeric column
+select sum(salary) as total_salary
+from employe
+
+-- AVG : average of a numeric column
+select avg(salary) as average_salary
+from employe
+
+-- MIN and MAX : smallest and biggest value
+select min(salary) as lowest_salary, max(salary) as highest_salary
+from employe
+
+-- GROUP BY : group rows and calculate per group
+-- example: how many employees in each department
+select deptname, count(*) as employees_in_dept
+from employe
+group by deptname
+
+-- example: average salary in each department
+select deptname, avg(salary) as avg_salary
+from employe
+group by deptname
+
+-- HAVING : filter after GROUP BY (WHERE filters before grouping)
+select deptname, count(*) as employees_in_dept
+from employe
+group by deptname
+having count(*) > 1
+
+-- DISTINCT : unique values only, no repeats
+select distinct deptname
+from employe
+
+-- LIKE : search pattern (% means any characters)
+select * from employe
+where name like 'w%'
+
+-- BETWEEN : value in a range
+select * from employe
+where salary between 20 and 100
+
+-- IN : match any value from a list
+select * from employe
+where deptname in ('CS', 'HR')
+
+-- JOIN : combine data from two tables using a common column
+create table department
+(
+dept_id int primary key,
+deptname varchar(30),
+location varchar(30)
+)
+
+insert into department(dept_id, deptname, location)
+values
+(1, 'CS', 'Srinagar'),
+(2, 'HR', 'Srinagar'),
+(3, 'Sales', 'Delhi')
+
+-- INNER JOIN : only matching rows from both tables
+select e.name, e.salary, e.deptname, d.location
+from employe e
+inner join department d
+on e.deptname = d.deptname
+
+-- LEFT JOIN : all rows from left table, matching from right
+select e.name, e.salary, e.deptname, d.location
+from employe e
+left join department d
+on e.deptname = d.deptname
