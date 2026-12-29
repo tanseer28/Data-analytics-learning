@@ -247,3 +247,63 @@ select e.name, e.salary, e.deptname, d.location
 from employe e
 left join department d
 on e.deptname = d.deptname
+
+
+-- ============================================================
+-- SQL Part 3: Advanced Practice
+-- CASE WHEN, Subquery, CTE, UNION, Window Functions, Date Functions
+-- Practice table assumed: employees(id, name, department, salary, joining_date)
+--                    sales(id, product, amount, sale_date)
+-- ============================================================
+
+-- 1) CASE WHEN: condition ke hisaab se naya result banana
+SELECT name, salary,
+  CASE
+    WHEN salary > 50000 THEN 'High'
+    WHEN salary > 30000 THEN 'Medium'
+    ELSE 'Low'
+  END AS salary_level
+FROM employees;
+
+-- 2) Subquery: query ke andar query
+-- Average salary se zyada salary wale employees
+SELECT name, salary
+FROM employees
+WHERE salary > (SELECT AVG(salary) FROM employees);
+
+-- 3) CTE: WITH se temporary result, padhne mein asaan
+WITH dept_avg AS (
+  SELECT department, AVG(salary) AS avg_salary
+  FROM employees
+  GROUP BY department
+)
+SELECT * FROM dept_avg
+WHERE avg_salary > 40000;
+
+-- 4) UNION: do SELECT ke result jodna
+-- UNION duplicate hatata hai, UNION ALL duplicate rakhta hai
+SELECT name FROM employees WHERE department = 'Sales'
+UNION
+SELECT name FROM employees WHERE department = 'HR';
+
+-- 5) Window Functions: har row ke saath ranking, rows merge nahi hoti
+SELECT name, department, salary,
+  ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS row_num,
+  RANK() OVER (ORDER BY salary DESC) AS salary_rank
+FROM employees;
+
+-- Har department mein sabse zyada salary wala
+SELECT * FROM (
+  SELECT name, department, salary,
+    ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS rn
+  FROM employees
+) t
+WHERE rn = 1;
+
+-- 6) Date Functions: monthly sales report
+SELECT YEAR(sale_date) AS sale_year,
+       MONTH(sale_date) AS sale_month,
+       SUM(amount) AS total_sales
+FROM sales
+GROUP BY YEAR(sale_date), MONTH(sale_date)
+ORDER BY sale_year, sale_month;
